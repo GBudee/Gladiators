@@ -1,0 +1,84 @@
+Goals:
+- Make a game that delivers on the storytelling of CK in an archetypal fantasy setting
+- A fixed initial world that the player gets to know, with at least two high fantasy stories to be told for each character
+- You can become a skeleton in order to seduce a necromancer
+- Military strategy is present but exists to serve the storytelling
+- Wide variety of fantasy archetypes present
+- Expand CK3 travel system into a D&D-inspired rpg 'adventure management' system
+
+Scope:
+- Use pixel art for the initial prototype
+- Rely on the expectation that the game takes place in the user's imagination
+
+UI Mockup:
+- Vignetting [CHECK]
+- Game Time Display (w/ Game Speed controls) [CHECK]
+- Character Display (Current Ruler) [CHECK]
+- Kingdom Label [CHECK]
+
+Map Functionality:
+- Create hover-highlightable regions [CHECK]
+- Create map view buttons [CHECK]
+- In Map View, show nothing [CHECK]
+- In Province view, show outlines [CHECK]
+  - Show province names (start with numbers) [CHECK]
+- Create .csv file with each province named and terrained [CHECK]
+- In Province View, replace numbers with province names & terrain [CHECK]
+- Create .csv file with each faction named & associated to territory [CHECK]
+- In Political View, show faction capitals, and color-code each faction [CHECK]
+
+Faction View panel:
+- Create UI mockup
+  - Panel selector (crown, sword, bow, staff, scythe, dove, person) [CHECK]
+  - Main panel [CHECK]
+  - Logo & color on flag [CHECK]
+  - Species [CHECK]
+  - Government type [CHECK]
+  - Alignment [CHECK]
+  - Leader view [CHECK]
+    - Species, stats, class & 3 Traits [CHECK]
+    - Spouse [CHECK]
+  - Current economic & military resources [CHECK]
+  - Holdings [CHECK]
+  - Relations to other factions [CHECK]
+- Integrate with faction data []
+  - Add starting resources to faction sheet []
+  - Create Characters sheet, w/ species, class, and traits [CHECK]
+    - Create species, class, and trait sheets, w/ stat changes [CHECK]
+    - Add support for reading empty int and List<int> spaces [CHECK]
+    - Import all the new sheets as GameState data [CHECK]
+  - Add palette colors for stats & opinion [CHECK]
+  - Create FactionPanel, PanelOptions, and PanelInput [CHECK]
+    - Create ResourceDisplay, CharacterDisplay, and MiniDisplay as components of FactionPanel [CHECK]
+    - PanelOptions should function like MapModeOptions with PanelInput to select the correct panel mode [...]
+    - In LateUpdate, have the faction panel show the state of the selected faction []
+
+LATER:
+- Simple diplomacy/character interactions, including Declare War
+  - Populate characters for each faction
+  - They are inspectable
+  - They have traits & stats (species, class, 3 traits -> d&d stats)
+- Unit/army control
+- Simple economy
+- TEST
+- Dungeons!
+- TEST
+- Add 5 council positions to the game (possibly to be cut down to 5)
+  - Give each council position a menu panel -- for instance, the military panel has the marshal at the top, who can be hired or fired, and troop management below
+  - Marshal (str)
+    - Underlings: generals
+  - Adventurer (dex)
+    - Underlings: adventuring party
+  - Wizard (int)
+    - Underlings: magic circle
+  - Reeve (wis)
+    - Underlings: your vassals
+  - Diplomat (cha)
+    - Underlings: spies in other courts
+- Make a unit system (characters can be selected, given orders, and move from province to province)
+- Make an economy -- gold earned from provinces, used to support armies
+- Make a diplomacy system, with relationships to province populations and other rulers
+  - Add declarations of war
+- Make a simple ai
+- Large map
+  - Middle-click drag & edge hover to navigate

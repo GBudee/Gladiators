@@ -1,0 +1,30 @@
+ID,CardType,Name,Cost,Power,Armor,Description,Tags,SpriteName
+1,Hero,Winston,,,25,2: Gain +1 Power.,,Winston
+2,Ally,Agile Gibbon,1,2,,Reach.,15,Monkey
+3,Ally,Training Bot,1,1,,Battlecry: Draw a card.,,TrainingBot
+4,Ally,Harold Winston,2,3,,,,Harold
+5,Ally,Brigitte,2,3,,Taunt.,17,Brigitte
+6,Ally,Omnic Droid,3,4,,,,Zenyatta
+7,Ally,Hammond,4,4,,Taunt. Barrier.,"16,17",Hamster
+8,Ally,Tracer,5,4,,Takes 2 actions per turn.,19,Tracer
+9,Ally,Mercy,5,3,,Activate: Give another friendly minion +2 power.,,Mercy
+10,Ally,Reinhardt,6,6,,"When exhausted, give a friendly minion in the same row Barrier.",,Reinhardt
+11,Spell,Enrage,1,,,Give a minion +2 power.,,
+12,Spell,Jump Pack,2,,,Give your Hero +3 Power and Ranged this turn.,,
+13,Spell,Tesla Cannon,4,,,Deal 1 damage to enemies in a row and Stun them.,,
+14,Spell,Projection Barrier,7,,,Give all characters in a row Barrier. Draw a card for each.,,
+15,Hero,Lilith,,,25,1: Kill a friendly minion. Draw a card.,,Lilith
+16,Ally,Carrion Birds,1,2,,,,
+17,Ally,Disciple,1,1,,Deathrattle: Summon a 1-Power Skeleton.,,
+18,Ally,Skeleton Summoner,3,3,,1c Activate: Summon a 1-Power Skeleton.,,
+19,Ally,Demon Hounds,2,2,,Battlecry: Summon a copy of this in the arena. It dies at end of turn.,,
+20,Ally,Necromancer,3,3,,Battlecry: Give your other minions +1 Power.,,
+21,Ally,Wraith,4,4,,Reach. Immune while attacking.,"15,22",
+22,Ally,Duriel,4,5,,Taunt. Activate: Destroy a friendly minion and gain +3 Power.,17,
+23,Ally,Skeletal Archer,2,3,,Immune while attacking.,22,
+24,Ally,Mephisto,5,6,,"When a friendly minion dies on your turn, deal 2 to the enemy Hero.",,
+25,Spell,Bone Wall,3,,,Summon three 1-Power Skeletons.,,
+26,Spell,Bone Armor,4,,,Give minions in any row +2 Power.,,
+27,Spell,Bone Shards,1,,,Deal 2 damage.,,
+28,Spell,Send to Hell!,4,,,Destroy a minion.,,
+29,Ally,Skeleton,1,1,,,,
